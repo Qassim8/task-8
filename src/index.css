@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+nav .active {
+  color: rgb(22, 22, 22);
+  font-weight: 600;
+  opacity: 8;
+}
